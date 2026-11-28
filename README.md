@@ -143,4 +143,4 @@ I'm always down to talk about AI, cool projects, research, or just geek out over
 
 ---
 
-*Still learning. Still building. Still figuring things out. 🚀*
+*Carpe Diem*
