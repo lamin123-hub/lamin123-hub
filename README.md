@@ -92,11 +92,7 @@ Basically, I get to combine chess, mathematics, and AI research. Pretty cool.
 
 *Code, commits, and a few late-night debugging sessions.*
 
-<!-- Replace YOUR_USERNAME with your GitHub username -->
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -106,7 +102,7 @@ I'm always down to talk about AI, cool projects, research, or just geek out over
 
 **Building something interesting? Let's talk.**
 
-[LinkedIn](https://www.linkedin.com/in/la-min-aung-9594a1347/) · GitHub · Chicago, IL
+[LinkedIn](https://www.linkedin.com/in/la-min-aung-9594a1347/) · [GitHub](https://github.com/lamin123-hub) · Chicago, IL
 
 ---
 
