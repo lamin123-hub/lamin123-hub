@@ -88,11 +88,46 @@ Basically, I get to combine chess, mathematics, and AI research. Pretty cool.
 
 ---
 
-## 📊 GitHub Activity
+## 🚀 Featured Projects
 
-### 🩺 [CareExplainAI](https://github.com/lamin123-hub/CareExplainAI)
+### 🩺 [CareExplainAI — AI-Powered Healthcare Assistant](https://github.com/lamin123-hub/CareExplainAI)
 
-An award-winning multilingual AI healthcare assistant built using React, TypeScript, and Google Gemini API.
+Ever looked at a medical document and thought, *"What does any of this even mean?"*
+
+At the **Color Hacks × Northwestern NSBE Hackathon**, my team developed a multilingual AI-powered healthcare assistant designed to make complex medical information more accessible.
+
+**My contributions:** Backend development, AI integration, and document-processing workflows.
+
+**Tech Stack:** React · TypeScript · Node.js · Express · Google Gemini API
+
+**Awards:**
+- 🏆 Best Social Good
+- 🏆 Best Health Equity
+- 🏆 Best Use of Gemini API
+
+[View Project Repository](https://github.com/lamin123-hub/CareExplainAI) | [Devpost](https://devpost.com/software/careexplainai)
+
+---
+
+### ♟️ [MURL — Machine Learning, Chess & Mathematics](https://github.com/lamin123-hub/MURL-Chess-Research)
+
+*How do different artificial intelligence algorithms make decisions under computational constraints?*
+
+As part of **MATH 496 — Mathematics Undergraduate Research Laboratory at UIC**, our research team investigated the performance of Minimax and Monte Carlo Tree Search across 20 tactical chess positions.
+
+**Research Focus:**
+- Search runtime and computational efficiency
+- First-move accuracy
+- Search depth and branching complexity
+- Mathematical foundations of AI decision-making
+
+**My contributions:** Research framing, comparative analysis, data visualization, experimental synthesis, and research poster development.
+
+The repository also includes separate AI-assisted Python implementations, unit tests, and demonstration benchmarks.
+
+**Tech Stack:** Python · Minimax · MCTS · Alpha-Beta Pruning · LaTeX
+
+[View Research Repository](https://github.com/lamin123-hub/MURL-Chess-Research) | [UIC MURL](https://murl.uic.edu/)
 
 
 
