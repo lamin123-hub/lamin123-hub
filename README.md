@@ -90,7 +90,9 @@ Basically, I get to combine chess, mathematics, and AI research. Pretty cool.
 
 ## 📊 GitHub Activity
 
-*Code, commits, and a few late-night debugging sessions.*
+### 🩺 [CareExplainAI](https://github.com/lamin123-hub/CareExplainAI)
+
+An award-winning multilingual AI healthcare assistant built using React, TypeScript, and Google Gemini API.
 
 
 
